@@ -1,4 +1,21 @@
 body{
     margin: 4px;
+}
+.maincontainer{
+    background-color: darkgoldenrod;
+}
+.secondarycontainer{
+    background-color: aquamarine;
+}
 
+.maincontainer, .secondarycontainer{
+padding-left: 10px;
+}
+
+h1{
+    text-align: center;
+}
+
+img {
+    size: 20px;
 }
